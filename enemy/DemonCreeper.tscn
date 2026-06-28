@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://bodv5vrlj0665"]
+
+[ext_resource type="Script" uid="uid://dbayrwkgu2wm0" path="res://enemy/DemonCreeper.gd" id="2_0nt5y"]
+[ext_resource type="Texture2D" uid="uid://gyc1jmtggddp" path="res://enemy/Demoncreeper.png" id="2_7l1t0"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7l1t0"]
+radius = 78.00274
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0nt5y"]
+radius = 8.430407
+
+[node name="DemonCreeper" type="CharacterBody2D" unique_id=1446578493]
+collision_layer = 2
+script = ExtResource("2_0nt5y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=522708510]
+position = Vector2(-0.9999995, 0)
+scale = Vector2(0.3976313, 0.39511445)
+shape = SubResource("CircleShape2D_7l1t0")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=81131721]
+texture_filter = 1
+rotation = -1.5716721
+texture = ExtResource("2_7l1t0")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=652888778]
+
+[node name="Zona_Ataque" type="Area2D" parent="." unique_id=918533241]
+scale = Vector2(3.2739017, 3.105023)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Zona_Ataque" unique_id=113122633]
+scale = Vector2(3.7976449, 3.7893066)
+shape = SubResource("CircleShape2D_0nt5y")
+
+[connection signal="body_entered" from="Zona_Ataque" to="." method="_on_zona_ataque_body_entered"]
+[connection signal="body_exited" from="Zona_Ataque" to="." method="_on_zona_ataque_body_exited"]

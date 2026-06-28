@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://b6cnxscca4foq"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_b80t8"]
+vertices = PackedVector2Array(9362, 3865.9766, -6356.9375, 3848.0078, -6322.047, -2902, 9362, -2902)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(-6332, -2912, 9372, -2912, 9372, 3876, -6367, 3858)])
+
+[node name="Mapa1" type="Node2D" unique_id=1769197603]
+position = Vector2(-87, -17)
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=554972879]
+navigation_polygon = SubResource("NavigationPolygon_b80t8")

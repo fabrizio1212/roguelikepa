@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://i2rvnuakn8do"]
+
+[ext_resource type="Script" uid="uid://h5wmxop45pya" path="res://scripts/Bala.gd" id="1_v8qja"]
+[ext_resource type="Texture2D" uid="uid://5weysuirvxp1" path="res://assets/Bala.png" id="2_t4vbm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v8qja"]
+size = Vector2(66, 5)
+
+[node name="Node2D" type="Area2D" unique_id=405087574]
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_v8qja")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=301236083]
+position = Vector2(18, -0.5)
+shape = SubResource("RectangleShape2D_v8qja")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=600528317]
+texture_filter = 1
+position = Vector2(-63.000008, 0)
+rotation = -3.1419842
+scale = Vector2(2.9899764, 3.0684586)
+texture = ExtResource("2_t4vbm")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=380847685]

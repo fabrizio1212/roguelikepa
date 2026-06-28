@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dyejdtol0t6mp"]
+
+[ext_resource type="Script" uid="uid://drfq47a3vmhk8" path="res://player/pistola.gd" id="1_qoy18"]
+
+[node name="ArmaBase" type="Node2D" unique_id=1576414082]
+script = ExtResource("1_qoy18")

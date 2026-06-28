@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://doidjb0ovs0um"]
+
+[ext_resource type="Script" uid="uid://bqafamw63031f" path="res://enemy/blood.gd" id="1_rnrp1"]
+[ext_resource type="Texture2D" uid="uid://dqfsrll4kjgwm" path="res://assets/SANGRE1.png" id="2_k0m7v"]
+[ext_resource type="Texture2D" uid="uid://b0d0mg180orb5" path="res://assets/SANGRE2.png" id="3_rypj8"]
+
+[node name="Blood" type="Sprite2D" unique_id=329781725]
+show_behind_parent = true
+script = ExtResource("1_rnrp1")
+textures = Array[Texture2D]([ExtResource("2_k0m7v"), ExtResource("3_rypj8")])

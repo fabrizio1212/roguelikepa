@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cg28t2gfxmq4p"]
+
+[sub_resource type="NavigationPolygon" id="NavigationPolygon_b80t8"]
+vertices = PackedVector2Array(47270.977, 48084, -40004.977, 48084, -39877.008, -30232.008, 47143.008, -30359.977)
+polygons = Array[PackedInt32Array]([PackedInt32Array(0, 1, 2, 3)])
+outlines = Array[PackedVector2Array]([PackedVector2Array(47153, -30370, -39887, -30242, -40015, 48094, 47281, 48094)])
+
+[node name="Level1" type="Node2D" unique_id=1769197603]
+position = Vector2(-87, -17)
+
+[node name="zonaspawn" type="ReferenceRect" parent="." unique_id=1896526596]
+offset_left = -38656.0
+offset_top = -28927.996
+offset_right = -38616.0
+offset_bottom = -28887.996
+scale = Vector2(2119.6533, 1901.3616)
+
+[node name="NavigationRegion2D" type="NavigationRegion2D" parent="." unique_id=554972879]
+navigation_polygon = SubResource("NavigationPolygon_b80t8")

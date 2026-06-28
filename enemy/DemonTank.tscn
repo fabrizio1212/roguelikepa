@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://stm7lehcujv7"]
+
+[ext_resource type="Script" uid="uid://dbpqcsmv1bda4" path="res://enemy/DemonTank.gd" id="1_e52mn"]
+[ext_resource type="Texture2D" uid="uid://ciqeyyer4oj4p" path="res://enemy/DemonTank.png" id="2_ox8io"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0i1xm"]
+radius = 78.00274
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_e52mn"]
+radius = 8.430407
+
+[node name="DemonTank" type="CharacterBody2D" unique_id=354391148]
+collision_layer = 2
+script = ExtResource("1_e52mn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1400827294]
+position = Vector2(-0.9999995, 0)
+scale = Vector2(0.3976313, 0.39511445)
+shape = SubResource("CircleShape2D_0i1xm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=578974609]
+texture_filter = 1
+rotation = -1.5716721
+texture = ExtResource("2_ox8io")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="." unique_id=860998492]
+
+[node name="Zona_Ataque" type="Area2D" parent="." unique_id=1599943963]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Zona_Ataque" unique_id=1641445510]
+scale = Vector2(3.7976449, 3.7893066)
+shape = SubResource("CircleShape2D_e52mn")
+
+[connection signal="body_entered" from="Zona_Ataque" to="." method="_on_zona_ataque_body_entered"]
+[connection signal="body_exited" from="Zona_Ataque" to="." method="_on_zona_ataque_body_exited"]
